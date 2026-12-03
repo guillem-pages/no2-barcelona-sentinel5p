@@ -1,0 +1,35 @@
+codi_eoi,nom_estacio,municipi,nom_comarca,tipus_estacio,area_urbana,latitud,longitud,NO2_invierno,cobertura_invierno,NO2_verano,cobertura_verano,NO2_2025,cobertura_2025,ratio_inv_ver,tipo
+08019043,Barcelona (Eixample),Barcelona,Barcelonès,traffic,urban,41.385315,2.1537998,37.2,100.0,25.5,93.0,29.1,96.0,1.46,tráfico
+08196001,Sant Andreu de la Barca,Sant Andreu de la Barca,Baix Llobregat,traffic,urban,41.4508,1.9748996,34.5,94.0,22.3,97.0,27.8,96.0,1.55,tráfico
+08124009,Mollet del Vallès,Mollet del Vallès,Vallès Oriental,traffic,suburban,41.549183,2.2120984,35.1,100.0,23.2,100.0,27.8,100.0,1.51,tráfico
+08125002,Montcada i Reixac,Montcada i Reixac,Vallès Occidental,traffic,suburban,41.48197,2.1882975,33.1,88.0,24.3,97.0,27.3,95.0,1.36,tráfico
+08187012,Sabadell,Sabadell,Vallès Occidental,traffic,urban,41.561214,2.1011107,35.3,100.0,21.1,100.0,26.3,99.0,1.67,tráfico
+08019044,Barcelona (Gràcia - Sant Gervasi),Barcelona,Barcelonès,traffic,urban,41.398724,2.1533988,33.7,100.0,20.8,99.0,25.2,97.0,1.62,tráfico
+08279011,Terrassa,Terrassa,Vallès Occidental,traffic,urban,41.556114,2.0073977,32.3,100.0,21.5,100.0,25.2,99.0,1.5,tráfico
+08194008,Sant Adrià de Besòs,Sant Adrià de Besòs,Barcelonès,traffic,urban,41.425594,2.2221997,34.0,100.0,20.2,100.0,24.8,97.0,1.68,tráfico
+08260010,Santa Perpètua de Mogoda,Santa Perpètua de Mogoda,Vallès Occidental,traffic,suburban,41.526722,2.1838,34.4,96.0,19.1,79.0,24.3,93.0,1.8,tráfico
+08245012,Santa Coloma de Gramenet,Santa Coloma de Gramenet,Barcelonès,background,urban,41.447422,2.209497,32.8,100.0,18.8,99.0,24.0,99.0,1.74,fondo
+08169008,El Prat de Llobregat (Jardins de la Pau),"Prat de Llobregat, el",Baix Llobregat,background,suburban,41.321487,2.0977015,29.4,99.0,18.4,100.0,23.6,99.0,1.6,fondo
+08263001,Sant Vicenç dels Horts (Ribot),Sant Vicenç dels Horts,Baix Llobregat,background,suburban,41.39219,2.0097985,32.9,100.0,17.1,95.0,23.1,98.0,1.92,fondo
+08169009,El Prat de Llobregat (Sagnier),"Prat de Llobregat, el",Baix Llobregat,background,suburban,41.321774,2.0821,29.9,100.0,18.5,95.0,22.9,97.0,1.62,fondo
+08096014,Granollers,Granollers,Vallès Oriental,traffic,urban,41.598682,2.2870984,32.5,98.0,16.5,97.0,22.4,99.0,1.97,tráfico
+08019050,Barcelona (Ciutadella),Barcelona,Barcelonès,background,urban,41.386406,2.1873982,29.8,100.0,20.8,100.0,22.4,100.0,1.43,fondo
+08019004,Barcelona (Poblenou),Barcelona,Barcelonès,background,urban,41.40388,2.204501,30.2,98.0,16.9,100.0,21.9,99.0,1.79,fondo
+08101001,L'Hospitalet de Llobregat,"Hospitalet de Llobregat, l'",Barcelonès,background,urban,41.370476,2.1149993,29.0,93.0,17.0,98.0,21.7,97.0,1.71,fondo
+08015021,Badalona,Badalona,Barcelonès,background,urban,41.443985,2.2378986,27.8,90.0,18.4,99.0,21.5,92.0,1.51,fondo
+08252006,Barberà del Vallès,Barberà del Vallès,Vallès Occidental,background,urban,41.512684,2.1253984,28.9,87.0,16.7,97.0,21.5,95.0,1.73,fondo
+08263007,Sant Vicenç dels Horts,Sant Vicenç dels Horts,Baix Llobregat,industrial,suburban,41.400845,1.9997202,28.4,98.0,15.4,99.0,20.4,95.0,1.84,industrial
+08114006,Martorell,Martorell,Baix Llobregat,background,suburban,41.475384,1.9212021,25.5,96.0,15.9,99.0,20.0,98.0,1.6,fondo
+08019054,Barcelona (Parc Vall Hebron),Barcelona,Barcelonès,background,urban,41.42611,2.1480017,25.0,99.0,15.3,100.0,18.5,98.0,1.63,fondo
+08202001,Sant Celoni,Sant Celoni,Vallès Oriental,background,suburban,41.6891,2.495701,25.3,97.0,15.5,100.0,18.0,99.0,1.63,fondo
+08019042,Barcelona (Sants),Barcelona,Barcelonès,background,urban,41.37878,2.133099,25.2,100.0,13.5,100.0,17.9,95.0,1.87,fondo
+08205002,Sant Cugat del Vallès,Sant Cugat del Vallès,Vallès Occidental,background,urban,41.476814,2.0889983,25.2,100.0,12.2,100.0,17.5,100.0,2.07,fondo
+08184006,Rubí,Rubí,Vallès Occidental,background,urban,41.492115,2.0424972,24.1,100.0,11.7,98.0,16.1,96.0,2.06,fondo
+08019057,Barcelona (Palau Reial),Barcelona,Barcelonès,background,urban,41.38749,2.1151996,20.9,100.0,13.2,99.0,15.2,99.0,1.58,fondo
+08157003,Pallejà (Roca de Vilana),Pallejà,Baix Llobregat,industrial,suburban,41.41528,1.9905012,17.9,100.0,11.6,98.0,13.3,97.0,1.54,industrial
+08121013,Mataró,Mataró,Maresme,background,urban,41.547176,2.4432983,19.2,99.0,9.4,100.0,12.9,96.0,2.04,fondo
+08301004,Viladecans - Atrium,Viladecans,Baix Llobregat,background,suburban,41.31335,2.0136087,20.0,99.0,9.6,99.0,12.8,96.0,2.08,fondo
+08089005,Gavà,Gavà,Baix Llobregat,background,suburban,41.303097,1.9914981,10.0,88.0,7.5,87.0,8.7,93.0,1.33,fondo
+08019058,Barcelona (Observatori Fabra),Barcelona,Barcelonès,background,suburban,41.41843,2.1238973,8.8,97.0,8.1,100.0,7.3,95.0,1.09,fondo
+08137001,Montseny (La Castanya),Montseny,Vallès Oriental,background,rural,41.77928,2.358002,2.5,100.0,2.1,96.0,2.0,98.0,1.19,fondo
+08019060,Barcelona (Navas),Barcelona,Barcelonès,traffic,urban,41.41591,2.1870944,,,,,,24.0,,tráfico
